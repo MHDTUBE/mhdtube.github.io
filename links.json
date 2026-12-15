@@ -1,0 +1,36 @@
+{
+  "name": "محمد حمادة",
+  "tagline": "أدوات الذكاء الاصطناعي بالعربي: شروحات، تجارب، وأدلة جاهزة",
+  "email": "mhmada.business@gmail.com",
+  "featured": [
+    {"title": "كل الأدلة والسكلز بمكان واحد", "url": "https://tenmeya.io/mhdhmada"},
+    {"title": "كورس تعلّم كلود من الصفر", "url": "https://tenmeya.io/mhdhmada/course/630cbd6a-702f-46d2-a48d-c67dd49854a2"}
+  ],
+  "links": [
+    {"title": "أمران فقط = Claude يعرفك تماماً ولا يبدأ من الصفر", "url": "https://docs.google.com/document/d/1S6P0rS3wuFfGk5SkVlniIpiWoI0P57zXUFIKWWAHMMc/edit?usp=sharing"},
+    {"title": "مونتاج موشن جرافيك بـ Google Flow", "url": "https://docs.google.com/document/d/1eOdcfShp9vnwKhnVjgaVd5s9cpKAZJBeSAHGWsvXz4g/edit?usp=sharing"},
+    {"title": "ستايلات أنيميشن بـ Claude Code", "url": "https://is.gd/EsOceV"},
+    {"title": "شرح إزالة العلامات المائية بـ Claude", "url": "https://drive.google.com/file/d/1QVY0tIsDUy8prIfhSY86wBwfjMkSTaPs/view?usp=sharing"},
+    {"title": "ريلز بستايل إسلامي", "url": "https://drive.google.com/drive/folders/1Wk3E0iSmTovaiK8YzztaNOY_pWNnGpSz?usp=sharing"},
+    {"title": "أمر ضبط إعدادات القواعد في كلود", "url": "https://docs.google.com/document/d/1bISBlJLzuVoN7ikM1SWpf1I6KcnZLEHDiqXOz5_d2_8/edit?usp=sharing"},
+    {"title": "وقّف تجمّع برومبتات: حمّل المرجع", "url": "https://drive.google.com/file/d/1QNtwEoXHWGbxj31SnpJumJSMobCPsvgL/view?usp=sharing"},
+    {"title": "الدليل: 500 اختصار جاهز للاستخدام", "url": "https://docs.google.com/document/d/1oXzXzQgsecfxoBqeEFSgwL4AdEouxxQ2/edit?usp=sharing"},
+    {"title": "حوّل أي صورة لفيديو بكلمة وحدة + 120 اختصار", "url": "https://shorturl.at/Qwrg3"},
+    {"title": "اختصارات GPT لتحويل أي شي لشرح بصري", "url": "https://shorturl.at/O0oIc"},
+    {"title": "اختصارات عملية لتوليد تصاميم بـ GPT", "url": "https://docs.google.com/document/d/1_oZMlAonLBFPWJaovxt2q5e31MNQtE66/edit?usp=sharing"},
+    {"title": "حوّل أي صورة لتصميم بكلمة وحدة بـ GPT", "url": "https://docs.google.com/document/d/1FA_6Wxig7q_6r_9bKHv7LacVYk7MhBr0/edit?usp=sharing"},
+    {"title": "اختصارات للصور الشخصية بـ GPT", "url": "https://docs.google.com/document/d/1JUh7w48Eu6L9-0v04U7GY61vkKEZBv-7/edit?usp=sharing"}
+  ],
+  "tools": [
+    {"title": "Dreamina Motion Studio: جرّب حتى 10 فيديوهات مجاناً", "url": "https://dreamina.capcut.com/sv2/ZSs3shWTp/"},
+    {"title": "KIMI K3.1 Pro", "url": "https://kimi.ai/?utm_campaign=TR_ciFy2arm&utm_content=&utm_medium=Instagram&utm_source=CH_pzQ7f4g6&utm_term="}
+  ],
+  "social": [
+    {"name": "Instagram", "url": "https://www.instagram.com/mhdtube"},
+    {"name": "YouTube", "url": "https://linktw.in/IwLYbM"},
+    {"name": "TikTok", "url": "https://www.tiktok.com/@mhdtube"},
+    {"name": "X", "url": "https://x.com/mhdhmada"},
+    {"name": "Threads", "url": "https://www.threads.com/@mhdtube"}
+  ],
+  "support": {"title": "ادعم المحتوى عبر PayPal", "url": "https://www.paypal.com/ncp/payment/VZQHMSPVKTRSN"}
+}
