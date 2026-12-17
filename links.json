@@ -5,9 +5,13 @@
   "featured": [],
   "links": [
     {
-      "title": "مقارنة: العربي والإنجليزي وكم بياكل توكين (PDF)",
-      "url": "https://drive.google.com/file/d/1cdIe5ccbNca2lJ5D3bn5ymsx8q0gG_nu/view?usp=drivesdk",
+      "title": "نظام عربي للبحث عن شغل (CV)",
+      "url": "https://github.com/mhdhmada/arab-job-search",
       "new": true
+    },
+    {
+      "title": "مقارنة: العربي والإنجليزي وكم بياكل توكين (PDF)",
+      "url": "https://drive.google.com/file/d/1cdIe5ccbNca2lJ5D3bn5ymsx8q0gG_nu/view?usp=drivesdk"
     },
     {
       "title": "دليل OpenUltron، مساعد صوتي على جهازك",
